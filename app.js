@@ -55,9 +55,27 @@ if(carousel){
   toggle.firstElementChild.textContent=stopped?'▶':'❚❚';
   carousel.dataset.autoplay=stopped?'off':'on';
  };
+ const transitionMs=680;
+ let finishTransition=null;
+ const settle=()=>{
+  if(finishTransition!==null){clearTimeout(finishTransition);finishTransition=null;}
+  slides.forEach((s,j)=>{s.hidden=j!==active;s.inert=j!==active;delete s.dataset.phase;});
+ };
  const show=(i,manual=false)=>{
-  active=(i+slides.length)%slides.length;
-  slides.forEach((s,j)=>{s.hidden=j!==active;});
+  const previous=active,next=(i+slides.length)%slides.length;
+  if(next!==previous){
+   if(slides[previous].contains(document.activeElement))carousel.focus({preventScroll:true});
+   settle();
+   active=next;
+   slides[next].hidden=false;
+   slides[next].inert=false;
+   slides[previous].inert=true;
+   if(!motion.matches){
+    slides[previous].dataset.phase='leaving';
+    slides[next].dataset.phase='entering';
+    finishTransition=setTimeout(settle,transitionMs);
+   }else settle();
+  }
   buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===active)));
   elapsed=0;last=null;carousel.style.setProperty('--slide-progress','0');
   if(manual)$('#slide-status').textContent=slides[active].getAttribute('aria-label')+' · '+(active+1)+' de '+slides.length;
@@ -89,7 +107,7 @@ if(carousel){
  stage.addEventListener('focusin',()=>{focus=true;sync();});
  stage.addEventListener('focusout',e=>{focus=stage.contains(e.relatedTarget);sync();});
  document.addEventListener('visibilitychange',sync);
- motion.addEventListener('change',e=>{stopped=e.matches;paintToggle();sync();});
+ motion.addEventListener('change',e=>{stopped=e.matches;settle();paintToggle();sync();});
  carousel.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();manually(active+(e.key==='ArrowRight'?1:-1));});
  paintToggle();sync();
 }
