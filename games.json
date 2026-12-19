@@ -1,8 +1,251 @@
 [
-{"id":"titanfall-2","name":"Titanfall 2","img":"titanfall.jpg","hero":"titan-hero.jpg","store":"Steam","url":"https://store.steampowered.com/app/1237970/Titanfall_2/","video":"V24ONWLpVmY","videoLabel":"Tráiler de campaña","discord":"1583922163264655532","price":4.49,"regular":29.99,"offer":"2027-01-04","systems":["Windows"],"devices":["PC"],"modes":["En solitario","Cooperativo","Competitivo"],"genres":["Acción","Historia"],"party":{"co-op":[2,4]},"capacity":"Campaña: 1 · Defensa de la frontera: hasta 4 en el mismo equipo","cross":"No contamos el PvP al calcular el tamaño del grupo.","label":"Un piloto. Un titán.","desc":"Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.","pick":"Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo."},
-{"id":"snow-shoveling-simulator","name":"Snow Shoveling Simulator","img":"nieve.jpg","store":"Roblox","url":"https://www.roblox.com/games/1252559098/Snow-Shoveling-Simulator","video":"5BT1ov-Pgm4","videoLabel":"Gameplay","discord":"1583921846234120324","price":0,"systems":["Windows","macOS","Android","iOS"],"devices":["PC","Móvil"],"modes":["En solitario","Servidor compartido"],"genres":["Incremental","Simulación"],"party":{"shared":[2,10]},"capacity":"Progreso individual · servidor compartido de hasta 10","cross":"Coincidir en el mismo servidor no implica objetivos cooperativos.","label":"De la pala a la quitanieves","desc":"Empiezas quitando nieve a pala, mejoras tus herramientas y acabas despejando las calles con vehículos.","pick":"Para repetir una tarea tranquila y ver cómo tus herramientas se comen cada vez más mapa.","sources":[["Capacidad del servidor","https://www.rolimons.com/game/1252559098"]]},
-{"id":"goose-goose-duck","name":"Goose Goose Duck","img":"ganso.jpg","store":"Steam","url":"https://store.steampowered.com/app/1568590/Goose_Goose_Duck/","video":"bHrHDenJlG8","videoLabel":"Tráiler con gameplay","discord":"1583922059044720773","price":0,"systems":["Windows","macOS","Android","iOS"],"devices":["PC","Móvil"],"modes":["Competitivo"],"genres":["Deducción social","Party"],"party":{"versus":[5,16]},"capacity":"Hasta 16; el filtro usa 5 como mínimo orientativo para grupo propio","cross":"PC y móvil. Compras opcionales.","label":"No te fíes del pato","desc":"Deducción social con roles raros y voz de proximidad. Los gansos hacen tareas y los patos intentan colársela al grupo.","pick":"Para un grupo grande al que le apetece discutir teorías y echarse unas risas.","extras":[["Google Play","https://play.google.com/store/apps/details?id=com.Gaggle.fun.GooseGooseDuck"],["App Store","https://apps.apple.com/es/app/goose-goose-duck/id1558248707"]]},
-{"id":"crab-game","name":"Crab Game","img":"crab.jpg","store":"Steam","url":"https://store.steampowered.com/app/1782210/Crab_Game/","video":"eHsIvXz6ryc","videoLabel":"Tráiler","discord":"1583513762537803927","price":0,"systems":["Windows","macOS","Linux"],"devices":["PC"],"modes":["Competitivo"],"genres":["Party","Minijuegos"],"party":{"versus":[2,35]},"capacity":"Hasta 35 jugadores en la misma sala","cross":"No es cooperativo: gana quien queda en pie. Cosméticos opcionales.","label":"Solo queda uno","desc":"Minijuegos de eliminación para picarte con tus amigos. Algunas pruebas se juegan mejor con una sala grande.","pick":"Cuando sois muchos y queréis caos competitivo sin comprar nada."},
-{"id":"what-remains-of-edith-finch","name":"What Remains of Edith Finch","img":"edith.jpg","store":"Steam","url":"https://store.steampowered.com/app/501300/What_Remains_of_Edith_Finch/","video":"vTEavxG04kg","videoLabel":"Tráiler oficial","discord":"1583513859954839732","price":4.62,"regular":18.49,"systems":["Windows"],"devices":["PC"],"modes":["En solitario"],"genres":["Historia","Exploración"],"party":{},"capacity":"1 jugador","label":"Una casa llena de historias","desc":"Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.","pick":"Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas."},
-{"id":"leaf-blower-revolution","name":"Leaf Blower Revolution","img":"hojas.jpg","store":"Steam","url":"https://store.steampowered.com/app/1468260/Leaf_Blower_Revolution__Idle_Game/","video":"jnv8EFI12nI","videoLabel":"Gameplay","discord":"1583513391522385951","price":0,"systems":["Windows"],"devices":["PC"],"modes":["En solitario"],"genres":["Incremental","Relajante"],"party":{},"capacity":"1 jugador","cross":"Extras de pago opcionales.","label":"Una hoja más","desc":"Empiezas quitando hojas a mano y acabas con un soplador que limpia zonas enteras en segundos. Mejora tu equipo y desbloquea nuevas zonas.","pick":"Si te apetece un incremental donde se nota lo que mejora tu herramienta."}
+  {
+    "id": "titanfall-2",
+    "name": "Titanfall 2",
+    "img": "titanfall.jpg",
+    "hero": "titan-hero.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1237970/Titanfall_2/",
+    "video": "V24ONWLpVmY",
+    "videoLabel": "Tráiler de campaña",
+    "discord": "1583922163264655532",
+    "price": 4.49,
+    "regular": 29.99,
+    "offer": "2027-01-04T19:00:00+01:00",
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "modes": [
+      "En solitario",
+      "Cooperativo",
+      "Competitivo"
+    ],
+    "genres": [
+      "Acción",
+      "Historia"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        4
+      ]
+    },
+    "capacity": "Campaña: 1 · Defensa de la frontera: hasta 4 en el mismo equipo",
+    "cross": "No contamos el PvP al calcular el tamaño del grupo.",
+    "label": "Un piloto. Un titán.",
+    "desc": "Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.",
+    "pick": "Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo.",
+    "priceChecked": "2026-12-19"
+  },
+  {
+    "id": "snow-shoveling-simulator",
+    "name": "Snow Shoveling Simulator",
+    "img": "nieve.jpg",
+    "store": "Roblox",
+    "url": "https://www.roblox.com/games/1252559098/Snow-Shoveling-Simulator",
+    "video": "5BT1ov-Pgm4",
+    "videoLabel": "Gameplay",
+    "discord": "1583921846234120324",
+    "price": 0,
+    "systems": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "devices": [
+      "PC",
+      "Móvil"
+    ],
+    "modes": [
+      "En solitario",
+      "Servidor compartido"
+    ],
+    "genres": [
+      "Incremental",
+      "Simulación"
+    ],
+    "party": {
+      "shared": [
+        2,
+        10
+      ]
+    },
+    "capacity": "Progreso individual · servidor compartido de hasta 10",
+    "cross": "Coincidir en el mismo servidor no implica objetivos cooperativos.",
+    "label": "De la pala a la quitanieves",
+    "desc": "Empiezas quitando nieve a pala, mejoras tus herramientas y acabas despejando las calles con vehículos.",
+    "pick": "Para repetir una tarea tranquila y ver cómo tus herramientas se comen cada vez más mapa.",
+    "sources": [
+      [
+        "Capacidad del servidor",
+        "https://www.rolimons.com/game/1252559098"
+      ]
+    ],
+    "priceChecked": "2026-12-19"
+  },
+  {
+    "id": "goose-goose-duck",
+    "name": "Goose Goose Duck",
+    "img": "ganso.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1568590/Goose_Goose_Duck/",
+    "video": "bHrHDenJlG8",
+    "videoLabel": "Tráiler con gameplay",
+    "discord": "1583922059044720773",
+    "price": 0,
+    "systems": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "devices": [
+      "PC",
+      "Móvil"
+    ],
+    "modes": [
+      "Competitivo"
+    ],
+    "genres": [
+      "Deducción social",
+      "Party"
+    ],
+    "party": {
+      "versus": [
+        5,
+        16
+      ]
+    },
+    "capacity": "Hasta 16; el filtro usa 5 como mínimo orientativo para grupo propio",
+    "cross": "PC y móvil. Compras opcionales.",
+    "label": "No te fíes del pato",
+    "desc": "Deducción social con roles raros y voz de proximidad. Los gansos hacen tareas y los patos intentan colársela al grupo.",
+    "pick": "Para un grupo grande al que le apetece discutir teorías y echarse unas risas.",
+    "extras": [
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=com.Gaggle.fun.GooseGooseDuck"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/es/app/goose-goose-duck/id1558248707"
+      ]
+    ],
+    "priceChecked": "2026-12-19"
+  },
+  {
+    "id": "crab-game",
+    "name": "Crab Game",
+    "img": "crab.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1782210/Crab_Game/",
+    "video": "eHsIvXz6ryc",
+    "videoLabel": "Tráiler",
+    "discord": "1583513762537803927",
+    "price": 0,
+    "systems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "modes": [
+      "Competitivo"
+    ],
+    "genres": [
+      "Party",
+      "Minijuegos"
+    ],
+    "party": {
+      "versus": [
+        2,
+        35
+      ]
+    },
+    "capacity": "Hasta 35 jugadores en la misma sala",
+    "cross": "No es cooperativo: gana quien queda en pie. Cosméticos opcionales.",
+    "label": "Solo queda uno",
+    "desc": "Minijuegos de eliminación para picarte con tus amigos. Algunas pruebas se juegan mejor con una sala grande.",
+    "pick": "Cuando sois muchos y queréis caos competitivo sin comprar nada.",
+    "priceChecked": "2026-12-19"
+  },
+  {
+    "id": "what-remains-of-edith-finch",
+    "name": "What Remains of Edith Finch",
+    "img": "edith.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/501300/What_Remains_of_Edith_Finch/",
+    "video": "vTEavxG04kg",
+    "videoLabel": "Tráiler oficial",
+    "discord": "1583513859954839732",
+    "price": 4.62,
+    "regular": 18.49,
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "Historia",
+      "Exploración"
+    ],
+    "party": {},
+    "capacity": "1 jugador",
+    "label": "Una casa llena de historias",
+    "desc": "Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.",
+    "pick": "Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas.",
+    "priceChecked": "2026-12-19",
+    "offer": "2027-01-04T19:00:00+01:00",
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/10106-comprar-what-remains-of-edith-finch-pc-steam/",
+        "price": 3.49,
+        "verifiedTotal": false,
+        "checked": "2026-12-19",
+        "note": "Clave Steam para Europa; precio anunciado, total en España no confirmado."
+      }
+    ]
+  },
+  {
+    "id": "leaf-blower-revolution",
+    "name": "Leaf Blower Revolution",
+    "img": "hojas.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1468260/Leaf_Blower_Revolution__Idle_Game/",
+    "video": "jnv8EFI12nI",
+    "videoLabel": "Gameplay",
+    "discord": "1583513391522385951",
+    "price": 0,
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "Incremental",
+      "Relajante"
+    ],
+    "party": {},
+    "capacity": "1 jugador",
+    "cross": "Extras de pago opcionales.",
+    "label": "Una hoja más",
+    "desc": "Empiezas quitando hojas a mano y acabas con un soplador que limpia zonas enteras en segundos. Mejora tu equipo y desbloquea nuevas zonas.",
+    "pick": "Si te apetece un incremental donde se nota lo que mejora tu herramienta.",
+    "priceChecked": "2026-12-19"
+  }
 ]

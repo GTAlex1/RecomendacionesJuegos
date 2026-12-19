@@ -1,6 +1,7 @@
+import {priceView,validAlternatives} from './pricing.mjs';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const base=document.body.dataset.base||'';
-const money=n=>n===0?'Gratis':new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'}).format(n);
+const money=n=>n===null?'Consultar precio':n===0?'Gratis':new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'}).format(n);
 const normalized=s=>s.toLocaleLowerCase('es').normalize('NFD').replace(/\p{Diacritic}/gu,'');
 const announce=s=>{const n=$('#notice');if(n)n.textContent=s;};
 const create=(name,cls,value)=>{const e=document.createElement(name);if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e;};
@@ -20,7 +21,7 @@ const navs=['all','amigos','ofertas','guardados'];
 const partyConfig={solo:['Solo',1,1],'2-4':['2–4',2,4],'5-6':['5–6',5,6],'7+':['7 o más',7,Infinity]};
 const matchesParty=(g,n)=>n===1?g.modes.includes('En solitario'):Object.values(g.party).some(([a,b])=>n>=a&&n<=b);
 const byQuick=(g,q)=>{const c=partyConfig[q];return !c||Object.values(g.party).some(([lo,hi])=>c[1]===1?g.modes.includes('En solitario'):lo<=c[2]&&hi>=c[1])||(c[1]===1&&g.modes.includes('En solitario'));};
-const isSale=g=>Boolean(g.regular && (!g.offer || new Date(g.offer+'T23:59:59+01:00')>=new Date()));
+const isSale=g=>priceView(g).sale;
 const gameLink=g=>base+'juegos/'+g.id+'/';
 function filterURL(){const p=new URLSearchParams();if(view)p.set('vista',view);if(quick)p.set('grupo',quick);for(const k of filters){const v=$('#'+k).value;if(v)p.set(k,v);}history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash);}
 function draw(){
@@ -30,7 +31,7 @@ function draw(){
  for(const card of $$('.card[data-id]',gameGrid)){const g=games.find(x=>x.id===card.dataset.id);if(!g)continue;
  const fields=normalized([g.name,g.label,g.store,...g.modes,...g.genres,...g.systems,...g.devices].join(' '));
  const byMode=!f.mode||(g.modes.includes(f.mode)&&(!f.player||(+f.player===1?f.mode==='En solitario':(()=>{const range=g.party[{'Cooperativo':'co-op','Competitivo':'versus','Servidor compartido':'shared'}[f.mode]];return range&&+f.player>=range[0]&&+f.player<=range[1];})())));
- const show=(!query||query.split(/\s+/).every(word=>fields.includes(word)))&&(!f.player||matchesParty(g,+f.player))&&byQuick(g,quick)&&byMode&&(!f.device||g.devices.includes(f.device))&&(!f.store||g.store===f.store)&&(!f.cost||(f.cost==='0'?g.price===0:f.cost==='sale'?isSale(g):g.price>0))&&(view==='amigos'?Object.keys(g.party).length>0:view==='ofertas'?isSale(g):view==='guardados'?saved.has(g.id):true);
+ const show=(!query||query.split(/\s+/).every(word=>fields.includes(word)))&&(!f.player||matchesParty(g,+f.player))&&byQuick(g,quick)&&byMode&&(!f.device||g.devices.includes(f.device))&&(!f.store||g.store===f.store)&&(!f.cost||(f.cost==='0'?priceView(g).price===0:f.cost==='sale'?isSale(g):priceView(g).price>0))&&(view==='amigos'?Object.keys(g.party).length>0:view==='ofertas'?isSale(g):view==='guardados'?saved.has(g.id):true);
  card.hidden=!show;count+=Number(show);
  }
  $('#result-count').textContent=count+' '+(count===1?'juego':'juegos');
@@ -38,15 +39,47 @@ function draw(){
  for(const nav of $$('[data-nav]'))nav.classList.toggle('active',nav.dataset.nav===(view||'all'));
 }
 function partyPreview(key){const cfg=partyConfig[key];for(const b of $$('[data-party]'))b.setAttribute('aria-pressed',String(b.dataset.party===key));$('#party-note').textContent=key==='solo'?'Juegos para una persona.':'Opciones para '+cfg[0]+'; revisa el aforo de cada modo.';const list=$('#party-list');list.replaceChildren();let featured=games.filter(g=>byQuick(g,key));if(key!=='solo') featured.sort((a,b)=>(a.modes.includes('Servidor compartido')-b.modes.includes('Servidor compartido'))||b.price-a.price);
- for(const g of featured.slice(0,2)){const a=create('a','party-card');a.href=gameLink(g);const img=create('img');img.src=base+'assets/'+g.img;img.alt='';const d=create('div');d.append(create('b','',g.name),create('span','',money(g.price)));a.append(img,d);list.append(a);}
+ for(const g of featured.slice(0,2)){const a=create('a','party-card');a.href=gameLink(g);const img=create('img');img.src=base+'assets/'+g.img;img.alt='';const d=create('div');d.append(create('b','',g.name),create('span','',money(priceView(g).price)));a.append(img,d);list.append(a);}
  if(!featured.length)list.append(create('p','muted','Ningún juego del catálogo encaja con ese grupo.'));
 }
 function paintComparison(){const tray=$('#compare-tray'),names=$('#compare-names');names.replaceChildren();for(const id of selected){const g=games.find(x=>x.id===id);if(!g)continue;const img=create('img');img.src=base+'assets/'+g.img;img.alt=g.name;img.title=g.name;names.append(img);}
 names.append(document.createTextNode(selected.size+' / 2 juegos'));tray.hidden=selected.size===0;$('#open-compare').disabled=selected.size!==2;for(const b of $$('[data-compare]')){const on=selected.has(b.dataset.compare);b.setAttribute('aria-pressed',on);b.textContent=on?'✓ Seleccionado':'＋ Comparar';}}
-function showComparison(){if(selected.size!==2)return;const d=$('#compare-data');d.replaceChildren();for(const id of selected){const g=games.find(x=>x.id===id);const cell=create('article');const img=create('img');img.src=base+'assets/'+g.img;img.alt='';const name=create('a','',g.name);name.href=gameLink(g);const h=create('h3');h.append(name);const dl=create('dl');for(const [k,v] of [['Precio',money(g.price)],['Jugadores',g.capacity],['Modo',g.modes.join(' · ')],['Plataformas',g.systems.join(' · ')],['Tienda',g.store]])dl.append(create('dt','',k),create('dd','',v));cell.append(img,h,dl);d.append(cell);}$('#compare-dialog').showModal();}
-if(gameGrid){
- try{const response=await fetch(base+'games.json');if(!response.ok)throw Error('catalog');games=await response.json();}catch{announce('No se pudieron cargar los filtros. Las fichas siguen disponibles.');}
- if(games.length){
+function showComparison(){if(selected.size!==2)return;const d=$('#compare-data');d.replaceChildren();for(const id of selected){const g=games.find(x=>x.id===id);const cell=create('article');const img=create('img');img.src=base+'assets/'+g.img;img.alt='';const name=create('a','',g.name);name.href=gameLink(g);const h=create('h3');h.append(name);const dl=create('dl');for(const [k,v] of [['Precio',money(priceView(g).price)],['Jugadores',g.capacity],['Modo',g.modes.join(' · ')],['Plataformas',g.systems.join(' · ')],['Tienda',g.store]])dl.append(create('dt','',k),create('dd','',v));cell.append(img,h,dl);d.append(cell);}$('#compare-dialog').showModal();}
+const carousel=$('.carousel');
+if(carousel){
+ const slides=$$('[data-slide]',carousel),buttons=$$('[data-goto]',carousel);
+ let active=0;
+ const show=i=>{
+  active=(i+slides.length)%slides.length;
+  slides.forEach((s,j)=>{s.hidden=j!==active;});
+  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===active)));
+  $('#slide-status').textContent=slides[active].getAttribute('aria-label')+' · '+(active+1)+' de '+slides.length;
+ };
+ buttons.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+ $('[data-previous]',carousel).addEventListener('click',()=>show(active-1));
+ $('[data-next]',carousel).addEventListener('click',()=>show(active+1));
+ carousel.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();show(active+(e.key==='ArrowRight'?1:-1));});
+}
+function drawPrices(){
+ for(const g of games){
+  const v=priceView(g);
+  for(const el of $$('[data-price="'+g.id+'"]')){
+   if(el.classList.contains('cover-price')){el.textContent=money(v.price);continue;}
+   el.replaceChildren(create('span','price',money(v.price)));
+   if(v.sale) el.append(create('del','',money(g.regular)));
+  }
+  for(const p of $$('[data-checked="'+g.id+'"]')){
+   if(!v.fresh&&!p.textContent.includes('Consulta la tienda')) p.append(document.createTextNode(' Consulta la tienda para ver el precio actual.'));
+  }
+  for(const node of $$('[data-offer-end="'+g.id+'"]'))node.hidden=!v.sale;
+  const current=new Set(validAlternatives(g).map(x=>x.url));
+  for(const node of $$('[data-alt="'+g.id+'"]'))node.hidden=!current.has(node.dataset.altUrl);
+  const a=$('.alternatives');if(a)a.hidden=!$$('[data-alt]:not([hidden])',a).length;
+ }
+}
+ try{const response=await fetch(base+'games.json');if(!response.ok)throw Error('catalog');games=await response.json();}catch{announce('No se pudo actualizar la vista. Las fichas siguen disponibles.');}
+drawPrices();
+ if(gameGrid&&games.length){
  view=navs.includes(params.get('vista'))&&params.get('vista')!=='all'?params.get('vista'):'';
  quick=Object.hasOwn(partyConfig,params.get('grupo'))?params.get('grupo'):'';
  for(const key of filters){const control=$('#'+key);const val=params.get(key);if(val!==null)control.value=val;control.addEventListener(key==='search'?'input':'change',()=>{if(key==='player')quick='';draw();filterURL();});}
@@ -59,4 +92,3 @@ if(gameGrid){
  $('#open-compare').addEventListener('click',showComparison);
  partyPreview(quick||'5-6');draw();
  }
-}

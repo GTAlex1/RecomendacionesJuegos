@@ -6,3 +6,9 @@ Catálogo estático en español. Edita `games.json` y ejecuta `node build.mjs`. 
 - `party` describe capacidad recomendada en el mismo modo/sala, no número de dueños del juego. `shared` significa servidor compartido, distinto de cooperativo.
 - Guardados solo en este navegador; no se usan cuentas. YouTube se carga al pulsar Reproducir y tiene enlace externo de respaldo.
 - Las portadas comerciales corresponden a sus editores. No contiene archivos de juegos ni vídeos redistribuidos.
+
+## Actualización diaria
+- `today.json` contiene la fecha local (AAAA-MM-DD) y los tres slugs únicos de la tanda, en orden de presentación. Añade las fichas a `games.json`; no elimines las anteriores. Si no hay hilo de Discord, omite `discord`.
+- Precios: `priceChecked` es la fecha local de la comprobación real; usa `price` en EUR para España. `regular` solo se informa si hay descuento y `offer` solo si existe fin conocido (preferir fecha y hora con zona). Cambia al precio nuevo o a `null` si no puede verificarse; nunca actualices la fecha sin comprobar.
+- `alternatives` es opcional: {store,url,price,checked,end?,verifiedTotal,note}. Si el importe final no está verificado, se marca «anunciado», no se presenta como total. No uses cuentas, precios de otra región, otra edición, VPN, suscripción o tarifas sin indicar.
+- Ejecuta `node build.mjs`, comprueba los resultados, y publica un único commit para la tanda y las actualizaciones de precio. La interfaz oculta descuentos vencidos y precios con más de dos días de antigüedad.
