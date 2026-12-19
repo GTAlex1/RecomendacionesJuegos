@@ -1,0 +1,62 @@
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const base=document.body.dataset.base||'';
+const money=n=>n===0?'Gratis':new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'}).format(n);
+const normalized=s=>s.toLocaleLowerCase('es').normalize('NFD').replace(/\p{Diacritic}/gu,'');
+const announce=s=>{const n=$('#notice');if(n)n.textContent=s;};
+const create=(name,cls,value)=>{const e=document.createElement(name);if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e;};
+function getSaved(){try{const data=JSON.parse(localStorage.getItem('rj:saved:v1')||'[]');return new Set(Array.isArray(data)?data.filter(x=>typeof x==='string'):[]);}catch{return new Set();}}
+let saved=getSaved();
+const selected=new Set();
+function refreshSaved(){for(const b of $$('[data-save]')){const on=saved.has(b.dataset.save);b.setAttribute('aria-pressed',String(on));b.replaceChildren(document.createTextNode(on?'◆ Guardado':'◇ Guardar'));}}
+refreshSaved();
+window.addEventListener('storage',e=>{if(e.key==='rj:saved:v1'){saved=getSaved();refreshSaved();draw();}});
+for(const b of $$('[data-save]')) b.addEventListener('click',()=>{const id=b.dataset.save;if(saved.has(id))saved.delete(id);else saved.add(id);try{localStorage.setItem('rj:saved:v1',JSON.stringify([...saved]));}catch{announce('Este navegador no permite guardar entre visitas.');}refreshSaved();draw();});
+for(const b of $$('[data-play]')) b.addEventListener('click',()=>{const p=b.closest('[data-video]');const id=p.dataset.video;if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;const el=create('iframe');el.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1';el.title='Vídeo: '+p.dataset.title;el.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';el.referrerPolicy='strict-origin-when-cross-origin';el.allowFullscreen=true;p.replaceChildren(el);el.focus();});
+const gameGrid=$('#game-grid');
+let games=[], view='', quick='';
+const filters=['search','player','mode','device','store','cost'];
+const params=new URLSearchParams(location.search);
+const navs=['all','amigos','ofertas','guardados'];
+const partyConfig={solo:['Solo',1,1],'2-4':['2–4',2,4],'5-6':['5–6',5,6],'7+':['7 o más',7,Infinity]};
+const matchesParty=(g,n)=>n===1?g.modes.includes('En solitario'):Object.values(g.party).some(([a,b])=>n>=a&&n<=b);
+const byQuick=(g,q)=>{const c=partyConfig[q];return !c||Object.values(g.party).some(([lo,hi])=>c[1]===1?g.modes.includes('En solitario'):lo<=c[2]&&hi>=c[1])||(c[1]===1&&g.modes.includes('En solitario'));};
+const isSale=g=>Boolean(g.regular && (!g.offer || new Date(g.offer+'T23:59:59+01:00')>=new Date()));
+const gameLink=g=>base+'juegos/'+g.id+'/';
+function filterURL(){const p=new URLSearchParams();if(view)p.set('vista',view);if(quick)p.set('grupo',quick);for(const k of filters){const v=$('#'+k).value;if(v)p.set(k,v);}history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash);}
+function draw(){
+ if(!gameGrid||!games.length)return;
+ const f=Object.fromEntries(filters.map(k=>[k,$('#'+k).value]));
+ const query=normalized(f.search.trim());let count=0;
+ for(const card of $$('.card[data-id]',gameGrid)){const g=games.find(x=>x.id===card.dataset.id);if(!g)continue;
+ const fields=normalized([g.name,g.label,g.store,...g.modes,...g.genres,...g.systems,...g.devices].join(' '));
+ const byMode=!f.mode||(g.modes.includes(f.mode)&&(!f.player||(+f.player===1?f.mode==='En solitario':(()=>{const range=g.party[{'Cooperativo':'co-op','Competitivo':'versus','Servidor compartido':'shared'}[f.mode]];return range&&+f.player>=range[0]&&+f.player<=range[1];})())));
+ const show=(!query||query.split(/\s+/).every(word=>fields.includes(word)))&&(!f.player||matchesParty(g,+f.player))&&byQuick(g,quick)&&byMode&&(!f.device||g.devices.includes(f.device))&&(!f.store||g.store===f.store)&&(!f.cost||(f.cost==='0'?g.price===0:f.cost==='sale'?isSale(g):g.price>0))&&(view==='amigos'?Object.keys(g.party).length>0:view==='ofertas'?isSale(g):view==='guardados'?saved.has(g.id):true);
+ card.hidden=!show;count+=Number(show);
+ }
+ $('#result-count').textContent=count+' '+(count===1?'juego':'juegos');
+ $('#empty').hidden=count!==0;
+ for(const nav of $$('[data-nav]'))nav.classList.toggle('active',nav.dataset.nav===(view||'all'));
+}
+function partyPreview(key){const cfg=partyConfig[key];for(const b of $$('[data-party]'))b.setAttribute('aria-pressed',String(b.dataset.party===key));$('#party-note').textContent=key==='solo'?'Juegos para una persona.':'Opciones para '+cfg[0]+'; revisa el aforo de cada modo.';const list=$('#party-list');list.replaceChildren();let featured=games.filter(g=>byQuick(g,key));if(key!=='solo') featured.sort((a,b)=>(a.modes.includes('Servidor compartido')-b.modes.includes('Servidor compartido'))||b.price-a.price);
+ for(const g of featured.slice(0,2)){const a=create('a','party-card');a.href=gameLink(g);const img=create('img');img.src=base+'assets/'+g.img;img.alt='';const d=create('div');d.append(create('b','',g.name),create('span','',money(g.price)));a.append(img,d);list.append(a);}
+ if(!featured.length)list.append(create('p','muted','Ningún juego del catálogo encaja con ese grupo.'));
+}
+function paintComparison(){const tray=$('#compare-tray'),names=$('#compare-names');names.replaceChildren();for(const id of selected){const g=games.find(x=>x.id===id);if(!g)continue;const img=create('img');img.src=base+'assets/'+g.img;img.alt=g.name;img.title=g.name;names.append(img);}
+names.append(document.createTextNode(selected.size+' / 2 juegos'));tray.hidden=selected.size===0;$('#open-compare').disabled=selected.size!==2;for(const b of $$('[data-compare]')){const on=selected.has(b.dataset.compare);b.setAttribute('aria-pressed',on);b.textContent=on?'✓ Seleccionado':'＋ Comparar';}}
+function showComparison(){if(selected.size!==2)return;const d=$('#compare-data');d.replaceChildren();for(const id of selected){const g=games.find(x=>x.id===id);const cell=create('article');const img=create('img');img.src=base+'assets/'+g.img;img.alt='';const name=create('a','',g.name);name.href=gameLink(g);const h=create('h3');h.append(name);const dl=create('dl');for(const [k,v] of [['Precio',money(g.price)],['Jugadores',g.capacity],['Modo',g.modes.join(' · ')],['Plataformas',g.systems.join(' · ')],['Tienda',g.store]])dl.append(create('dt','',k),create('dd','',v));cell.append(img,h,dl);d.append(cell);}$('#compare-dialog').showModal();}
+if(gameGrid){
+ try{const response=await fetch(base+'games.json');if(!response.ok)throw Error('catalog');games=await response.json();}catch{announce('No se pudieron cargar los filtros. Las fichas siguen disponibles.');}
+ if(games.length){
+ view=navs.includes(params.get('vista'))&&params.get('vista')!=='all'?params.get('vista'):'';
+ quick=Object.hasOwn(partyConfig,params.get('grupo'))?params.get('grupo'):'';
+ for(const key of filters){const control=$('#'+key);const val=params.get(key);if(val!==null)control.value=val;control.addEventListener(key==='search'?'input':'change',()=>{if(key==='player')quick='';draw();filterURL();});}
+ for(const b of $$('[data-party]'))b.addEventListener('click',()=>partyPreview(b.dataset.party));
+ $('#party-link').addEventListener('click',()=>{quick=$('[data-party][aria-pressed=true]').dataset.party;view='';for(const k of filters)$('#'+k).value='';draw();filterURL();});
+ for(const a of $$('[data-nav]'))a.addEventListener('click',e=>{e.preventDefault();view=a.dataset.nav==='all'?'':a.dataset.nav;quick='';for(const k of filters)$('#'+k).value='';draw();history.replaceState(null,'',location.pathname+'#catalogo');filterURL();$('#catalogo').scrollIntoView();});
+ $('#reset').addEventListener('click',()=>{view='';quick='';for(const k of filters)$('#'+k).value='';draw();filterURL();});
+ for(const b of $$('[data-compare]'))b.addEventListener('click',()=>{let id=b.dataset.compare;if(selected.has(id))selected.delete(id);else if(selected.size<2)selected.add(id);else{announce('Quita uno de los dos juegos para comparar otro.');return;}paintComparison();});
+ $('#clear-compare').addEventListener('click',()=>{selected.clear();paintComparison();});
+ $('#open-compare').addEventListener('click',showComparison);
+ partyPreview(quick||'5-6');draw();
+ }
+}
