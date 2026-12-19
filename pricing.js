@@ -17,3 +17,13 @@ export function priceView(g,now=new Date()){
 export function validAlternatives(g,now=new Date()){
  return (g.alternatives??[]).filter(o=>isFresh(o.checked,now)&&!hasEnded(o.end,now)&&Number.isFinite(o.price)&&o.price>0);
 }
+
+// An advertised alternative is not a verified checkout total.
+export function priceContext(g,now=new Date()){
+ const p=priceView(g,now), h=g.historical;
+ if(!p.fresh||p.price<=0||!h||!Number.isFinite(h.low)||h.low<=0||
+    !/^https:\/\//.test(h.url??'')||h.store!==g.store||!['ES','EUR'].includes(h.region)||
+    !isFresh(h.checked,now)) return null;
+ const delta=Math.round((p.price-h.low)*100);
+ return {label:delta<0?'Por debajo del mínimo histórico registrado':delta===0?'Iguala el mínimo histórico registrado':'Por encima del mínimo histórico registrado',low:h.low,url:h.url,scope:h.region==='ES'?'España':'Referencia en euros'};
+}
