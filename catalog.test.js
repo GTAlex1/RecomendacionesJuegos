@@ -63,3 +63,10 @@ test('el build agrega un día sin perder otros ni duplicar al repetir',()=>{
  assert.match(read(join(path,'index.html'),'utf8'),/Ver ficha/);
  }finally{rmSync(path,{recursive:true,force:true});}
 });
+test('AION 2 ofrece tamaños exactos distintos sin rellenar el hueco',()=>{
+ const aion=game('aion-2');
+ assert(fits(aion,{player:'5',mode:'Cooperativo'}));
+ assert(fits(aion,{player:'10',mode:'Cooperativo'}));
+ assert(!fits(aion,{player:'8',mode:'Cooperativo'}));
+ assert(capacityLabels(aion).includes('Cooperativo · 5 y 10'));
+});

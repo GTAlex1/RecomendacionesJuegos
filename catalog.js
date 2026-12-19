@@ -2,7 +2,9 @@ import {priceView} from './pricing.js';
 export const partyConfig={solo:['Solo',1,1],'2-4':['2–4',2,4],'5-6':['5–6',5,6],'7+':['7 o más',7,Infinity]};
 export const partyModes={'Cooperativo':'co-op','Competitivo':'versus','Servidor compartido':'shared'};
 const normalize=s=>s.toLocaleLowerCase('es').normalize('NFD').replace(/\p{Diacritic}/gu,'');
-const ranges=(g,mode,view)=>Object.entries(g.party??{}).filter(([k])=>(!mode||partyModes[mode]===k)&&(view!=='amigos'||k!=='shared')).map(([,v])=>v);
+export const partyIntervals=value=>Array.isArray(value)?(Array.isArray(value[0])?value:[value]):[];
+export const allPartyIntervals=g=>Object.values(g.party??{}).flatMap(partyIntervals);
+const ranges=(g,mode,view)=>Object.entries(g.party??{}).filter(([k])=>(!mode||partyModes[mode]===k)&&(view!=='amigos'||k!=='shared')).flatMap(([,v])=>partyIntervals(v));
 export function fits(g,{player='',mode='',quick='',view=''}={}){
  if(mode&&!g.modes.includes(mode))return false;
  const solo=g.modes.includes('En solitario')&&(!mode||mode==='En solitario')&&view!=='amigos';
@@ -29,7 +31,7 @@ export function matchesGame(g,f,{view='',quick='',saved=new Set(),now=new Date()
 export function capacityLabels(g){
  return [...(g.modes.includes('En solitario')?['1 jugador']:[]),
  ...Object.entries(partyModes).flatMap(([name,key])=>{
-  const r=g.party?.[key]; if(!r)return [];
-  return [name+' · '+(r[0]===r[1]?r[0]:r.join('–'))];
+  const r=partyIntervals(g.party?.[key]); if(!r.length)return [];
+  return [name+' · '+new Intl.ListFormat('es').format(r.map(([a,b])=>a===b?String(a):a+'–'+b))];
  })];
 }

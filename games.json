@@ -261,5 +261,172 @@
     "desc": "Empiezas quitando hojas a mano y acabas con un soplador que limpia zonas enteras en segundos. Mejora tu equipo y desbloquea nuevas zonas.",
     "pick": "Si te apetece un incremental donde se nota lo que mejora tu herramienta.",
     "priceChecked": "2026-12-19"
+  },
+  {
+    "id": "machine-party",
+    "name": "Machine Party",
+    "img": "machine-party.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/4108000/Machine_Party/?cc=es&l=spanish",
+    "video": "MbcdgAZPSzA",
+    "videoLabel": "Tráiler oficial de lanzamiento",
+    "price": 5.61,
+    "regular": 7.49,
+    "offer": "2027-01-04T19:00:00+01:00",
+    "priceChecked": "2026-12-19",
+    "devices": [
+      "PC",
+      "Consola"
+    ],
+    "systems": [
+      "Windows",
+      "PS5",
+      "Xbox Series X|S",
+      "Nintendo Switch"
+    ],
+    "modes": [
+      "Competitivo",
+      "Cooperativo"
+    ],
+    "genres": [
+      "Terror",
+      "Party"
+    ],
+    "party": {
+      "versus": [
+        2,
+        4
+      ],
+      "co-op": [
+        2,
+        4
+      ]
+    },
+    "capacity": "2–4 jugadores, en línea o en local según plataforma",
+    "label": "Minijuegos de terror para 2–4",
+    "desc": "Una colección de minijuegos de terror con humor negro. Algunas pruebas os enfrentan entre vosotros y otras os obligan a colaborar. Tiene violencia gráfica.",
+    "pick": "Recomendación de la comunidad. Para una noche de risas y sustos con tu grupo, no para jugar solo.",
+    "extras": [
+      [
+        "Xbox",
+        "https://www.xbox.com/es-ES/games/store/machine-party/9ngjsb0wdwrp"
+      ],
+      [
+        "PlayStation Store",
+        "https://store.playstation.com/es-es/concept/10020086"
+      ],
+      [
+        "Nintendo",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Machine-Party-3253317.html"
+      ]
+    ]
+  },
+  {
+    "id": "honkai-star-rail",
+    "name": "Honkai: Star Rail",
+    "img": "honkai-star-rail.jpg",
+    "store": "Epic Games Store",
+    "url": "https://store.epicgames.com/p/honkai-star-rail?lang=es-ES",
+    "video": "w8vPZrMFiZ4",
+    "videoLabel": "Tráiler de lanzamiento · Interstellar Journey",
+    "price": 0,
+    "priceChecked": "2026-12-19",
+    "devices": [
+      "PC",
+      "Móvil",
+      "Consola"
+    ],
+    "systems": [
+      "Windows",
+      "Android",
+      "iOS",
+      "PS5"
+    ],
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "RPG",
+      "Historia",
+      "Combate por turnos"
+    ],
+    "party": {},
+    "capacity": "1 jugador · sin campaña cooperativa",
+    "label": "Un RPG espacial de combates por turnos",
+    "desc": "Viaja de mundo en mundo a bordo del Expreso Astral, conoce a sus personajes y combina habilidades en equipos de cuatro. Es gratuito, con compras opcionales y gacha.",
+    "pick": "Si buscas una historia larga, mundos con personalidad y personajes que acaban importándote. Amphoreus es uno de sus arcos; no hace falta saber nada de él para empezar.",
+    "extras": [
+      [
+        "HoYoPlay",
+        "https://hsr.hoyoverse.com/es-es/"
+      ],
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=com.HoYoverse.hkrpgoversea&gl=ES"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/es/app/honkai-star-rail/id1599719154"
+      ],
+      [
+        "PS5",
+        "https://www.playstation.com/es-es/games/honkai-star-rail/"
+      ]
+    ]
+  },
+  {
+    "id": "aion-2",
+    "name": "AION 2",
+    "img": "aion-2.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/3393110/AION_2/",
+    "video": "vZV1pQP09p8",
+    "videoLabel": "Tráiler de gameplay · gamescom",
+    "price": 0,
+    "priceChecked": "2026-12-19",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "modes": [
+      "En solitario",
+      "Cooperativo",
+      "Competitivo"
+    ],
+    "genres": [
+      "MMORPG",
+      "Fantasía",
+      "Acción"
+    ],
+    "party": {
+      "co-op": [
+        [
+          5,
+          5
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    "capacity": "Mazmorras en solitario o para 5; incursiones de 10. También tiene PvP.",
+    "label": "Vuela por Atreia y entra en mazmorras en grupo",
+    "desc": "MMORPG de fantasía de acción en tiempo real. Explora Atreia a pie o volando, aprende a esquivar y coordina las habilidades de tu clase con el grupo. La versión global para PC es gratuita, con compras opcionales.",
+    "pick": "Para un grupo que quiera un MMO al que volver a menudo. Las mazmorras y las incursiones ofrecen objetivos en común; no todo gira en torno al PvP.",
+    "extras": [
+      [
+        "Web oficial y PURPLE",
+        "https://aion2.plaync.com/en-us/"
+      ]
+    ],
+    "sources": [
+      [
+        "Detalles de la versión global · NC",
+        "https://about.nc.com/en/news/article/aion2_update_20261021"
+      ]
+    ]
   }
 ]

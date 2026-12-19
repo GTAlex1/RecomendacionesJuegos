@@ -1,5 +1,5 @@
 import {priceView,validAlternatives,priceContext} from './pricing.js?v=3';
-import {partyConfig,fits,matchesGame} from './catalog.js?v=1';
+import {partyConfig,fits,matchesGame} from './catalog.js?v=2';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const base=document.body.dataset.base||'';
 const money=n=>n===null?'Consultar precio':n===0?'Gratis':new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'}).format(n);

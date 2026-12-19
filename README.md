@@ -3,7 +3,7 @@ Catálogo estático en español. Edita `games.json` y ejecuta `node build.mjs`. 
 
 - Cada juego tiene enlace directo en `juegos/<slug>/`; el catálogo y las fichas funcionan como páginas estáticas.
 - Los precios en euros son una referencia del 19 de diciembre de 2026 (España), no un precio en directo. Los enlaces de tienda son la fuente actual.
-- `party` describe capacidad recomendada en el mismo modo/sala, no número de dueños del juego. `shared` significa servidor compartido, distinto de cooperativo.
+- `party` describe capacidad recomendada en el mismo modo/sala, no número de dueños del juego. Acepta [mínimo,máximo] o varios intervalos (por ejemplo, [[5,5],[10,10]] para tamaños distintos sin resultados falsos entre ellos). `shared` significa servidor compartido, distinto de cooperativo.
 - Guardados solo en este navegador; no se usan cuentas. YouTube se carga al pulsar Reproducir y tiene enlace externo de respaldo.
 - Las portadas comerciales corresponden a sus editores. No contiene archivos de juegos ni vídeos redistribuidos.
 
