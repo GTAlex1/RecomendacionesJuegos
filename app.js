@@ -1,4 +1,4 @@
-import {priceView,validAlternatives} from './pricing.mjs';
+import {priceView,validAlternatives} from './pricing.js';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const base=document.body.dataset.base||'';
 const money=n=>n===null?'Consultar precio':n===0?'Gratis':new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'}).format(n);
