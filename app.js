@@ -109,7 +109,7 @@ function drawPrices(){
   const a=$('.alternatives');if(a)a.hidden=!$$('[data-alt]:not([hidden])',a).length;
  }
 }
- try{const response=await fetch(base+'games.json');if(!response.ok)throw Error('catalog');games=await response.json();}catch{announce('No se pudo actualizar la vista. Las fichas siguen disponibles.');}
+ try{const response=await fetch(base+'games.json?v='+encodeURIComponent(document.body.dataset.build||''));if(!response.ok)throw Error('catalog');games=await response.json();}catch{announce('No se pudo actualizar la vista. Las fichas siguen disponibles.');}
 drawPrices();
  if(gameGrid&&games.length){
  view=navs.includes(params.get('vista'))&&params.get('vista')!=='all'?params.get('vista'):'';
