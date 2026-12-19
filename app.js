@@ -48,17 +48,49 @@ function showComparison(){if(selected.size!==2)return;const d=$('#compare-data')
 const carousel=$('.carousel');
 if(carousel){
  const slides=$$('[data-slide]',carousel),buttons=$$('[data-goto]',carousel);
- let active=0;
- const show=i=>{
+ const stage=$('.hero-stage',carousel),toggle=$('[data-autoplay]',carousel);
+ const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+ const duration=4000;
+ let active=0,stopped=motion.matches,hover=false,focus=false,elapsed=0,last=null,raf=null;
+ const paintToggle=()=>{
+  toggle.setAttribute('aria-label',stopped?'Reanudar carrusel':'Pausar carrusel');
+  toggle.firstElementChild.textContent=stopped?'▶':'❚❚';
+  carousel.dataset.autoplay=stopped?'off':'on';
+ };
+ const show=(i,manual=false)=>{
   active=(i+slides.length)%slides.length;
   slides.forEach((s,j)=>{s.hidden=j!==active;});
   buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===active)));
-  $('#slide-status').textContent=slides[active].getAttribute('aria-label')+' · '+(active+1)+' de '+slides.length;
+  elapsed=0;last=null;carousel.style.setProperty('--slide-progress','0');
+  if(manual)$('#slide-status').textContent=slides[active].getAttribute('aria-label')+' · '+(active+1)+' de '+slides.length;
  };
- buttons.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
- $('[data-previous]',carousel).addEventListener('click',()=>show(active-1));
- $('[data-next]',carousel).addEventListener('click',()=>show(active+1));
- carousel.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();show(active+(e.key==='ArrowRight'?1:-1));});
+ const tick=now=>{
+  raf=null;
+  if(stopped||hover||focus||document.hidden){last=null;return;}
+  if(last!==null)elapsed+=now-last;
+  last=now;
+  if(elapsed>=duration)show(active+1);
+  else carousel.style.setProperty('--slide-progress',String(elapsed/duration));
+  raf=requestAnimationFrame(tick);
+ };
+ const sync=()=>{
+  if(raf!==null)cancelAnimationFrame(raf);
+  raf=null;last=null;
+  if(!stopped&&!hover&&!focus&&!document.hidden)raf=requestAnimationFrame(tick);
+ };
+ const manually=i=>{show(i,true);sync();};
+ buttons.forEach((b,i)=>b.addEventListener('click',()=>manually(i)));
+ $('[data-previous]',carousel).addEventListener('click',()=>manually(active-1));
+ $('[data-next]',carousel).addEventListener('click',()=>manually(active+1));
+ toggle.addEventListener('click',()=>{stopped=!stopped;paintToggle();sync();});
+ stage.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hover=true;sync();}});
+ stage.addEventListener('pointerleave',()=>{hover=false;sync();});
+ stage.addEventListener('focusin',()=>{focus=true;sync();});
+ stage.addEventListener('focusout',e=>{focus=stage.contains(e.relatedTarget);sync();});
+ document.addEventListener('visibilitychange',sync);
+ motion.addEventListener('change',e=>{stopped=e.matches;paintToggle();sync();});
+ carousel.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();manually(active+(e.key==='ArrowRight'?1:-1));});
+ paintToggle();sync();
 }
 function drawPrices(){
  for(const g of games){
