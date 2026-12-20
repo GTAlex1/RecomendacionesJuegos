@@ -38,7 +38,7 @@
     "label": "Un piloto. Un titán.",
     "desc": "Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.",
     "pick": "Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo.",
-    "priceChecked": "2026-12-19",
+    "priceChecked": "2026-12-20",
     "historical": {
       "low": 2.99,
       "url": "https://steamdb.info/app/1237970/",
@@ -211,7 +211,7 @@
     "label": "Una casa llena de historias",
     "desc": "Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.",
     "pick": "Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas.",
-    "priceChecked": "2026-12-19",
+    "priceChecked": "2026-12-20",
     "offer": "2027-01-04T19:00:00+01:00",
     "alternatives": [
       {
@@ -273,7 +273,7 @@
     "price": 5.61,
     "regular": 7.49,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-19",
+    "priceChecked": "2026-12-20",
     "devices": [
       "PC",
       "Consola"
@@ -428,5 +428,120 @@
         "https://about.nc.com/en/news/article/aion2_update_20261021"
       ]
     ]
+  },
+  {
+    "id": "clean-the-ocean",
+    "name": "Clean the Ocean!",
+    "img": "clean-ocean.jpg",
+    "store": "Roblox",
+    "url": "https://www.roblox.com/games/116408216883151/Clean-the-Ocean",
+    "price": 0,
+    "priceChecked": "2026-12-20",
+    "devices": [
+      "PC",
+      "Móvil"
+    ],
+    "systems": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "modes": [
+      "En solitario",
+      "Cooperativo"
+    ],
+    "genres": [
+      "Incremental",
+      "Simulación"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        6
+      ]
+    },
+    "capacity": "En solitario o en tripulación de hasta 6",
+    "cross": "Compras opcionales en Roblox.",
+    "label": "Del rastrillo al barco limpiador",
+    "desc": "Recoge basura flotante, véndela en las islas y mejora tus herramientas. Empiezas con un rastrillo y acabas limpiando con barcos y drones.",
+    "pick": "Si te mola ver cómo una tarea simple cambia por completo al mejorar la herramienta."
+  },
+  {
+    "id": "webfishing",
+    "name": "WEBFISHING",
+    "img": "webfishing.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/3146520/WEBFISHING/?cc=ES",
+    "video": "l1vxoBfrlXk",
+    "videoLabel": "Tráiler",
+    "price": 4.99,
+    "priceChecked": "2026-12-20",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "modes": [
+      "En solitario",
+      "Cooperativo"
+    ],
+    "genres": [
+      "Pesca",
+      "Relajante"
+    ],
+    "party": {},
+    "capacity": "En solitario o en línea con amigos",
+    "cross": "Interfaz en inglés.",
+    "label": "Pesca y charla con amigos",
+    "desc": "Un campamento para pescar, hacer el tonto y buscar capturas raras. Desbloqueas cebos, cañas y cosméticos conforme llenas el diario.",
+    "pick": "Para una tarde de charla con colegas sin que todo sea competir.",
+    "historical": {
+      "low": 4.99,
+      "url": "https://steamdb.info/app/3146520/",
+      "store": "Steam",
+      "region": "EUR",
+      "checked": "2026-12-20"
+    }
+  },
+  {
+    "id": "the-forgotten-city",
+    "name": "The Forgotten City",
+    "img": "forgotten-city.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/874260/The_Forgotten_City/?cc=ES",
+    "video": "qRYIPQXBrIo",
+    "videoLabel": "Tráiler oficial",
+    "price": 3.74,
+    "regular": 24.99,
+    "priceChecked": "2026-12-20",
+    "offer": "2027-01-04T19:00:00+01:00",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "Historia",
+      "Misterio",
+      "Exploración"
+    ],
+    "party": {},
+    "capacity": "1 jugador",
+    "label": "Una ciudad romana atrapada en un bucle",
+    "desc": "Explora una ciudad antigua, interroga a sus habitantes y usa lo que aprendes en cada vuelta para probar decisiones nuevas.",
+    "pick": "Para jugar por la historia y descubrir cómo se conectan sus personajes, no por el combate.",
+    "historical": {
+      "low": 3.74,
+      "url": "https://steamdb.info/app/874260/",
+      "store": "Steam",
+      "region": "EUR",
+      "checked": "2026-12-20"
+    }
   }
 ]
