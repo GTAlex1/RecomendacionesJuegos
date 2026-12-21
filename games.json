@@ -38,7 +38,7 @@
     "label": "Un piloto. Un titán.",
     "desc": "Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.",
     "pick": "Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo.",
-    "priceChecked": "2026-12-20",
+    "priceChecked": "2026-12-21",
     "historical": {
       "low": 2.99,
       "url": "https://steamdb.info/app/1237970/",
@@ -211,7 +211,7 @@
     "label": "Una casa llena de historias",
     "desc": "Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.",
     "pick": "Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas.",
-    "priceChecked": "2026-12-20",
+    "priceChecked": "2026-12-21",
     "offer": "2027-01-04T19:00:00+01:00",
     "alternatives": [
       {
@@ -219,7 +219,7 @@
         "url": "https://www.instant-gaming.com/es/10106-comprar-what-remains-of-edith-finch-pc-steam/",
         "price": 3.49,
         "verifiedTotal": false,
-        "checked": "2026-12-19",
+        "checked": "2026-12-21",
         "note": "Clave Steam para Europa; precio anunciado, total en España no confirmado."
       }
     ],
@@ -273,7 +273,7 @@
     "price": 5.61,
     "regular": 7.49,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-20",
+    "priceChecked": "2026-12-21",
     "devices": [
       "PC",
       "Consola"
@@ -476,7 +476,7 @@
     "video": "l1vxoBfrlXk",
     "videoLabel": "Tráiler",
     "price": 4.99,
-    "priceChecked": "2026-12-20",
+    "priceChecked": "2026-12-21",
     "devices": [
       "PC"
     ],
@@ -515,7 +515,7 @@
     "videoLabel": "Tráiler oficial",
     "price": 3.74,
     "regular": 24.99,
-    "priceChecked": "2026-12-20",
+    "priceChecked": "2026-12-21",
     "offer": "2027-01-04T19:00:00+01:00",
     "devices": [
       "PC"
@@ -542,6 +542,143 @@
       "store": "Steam",
       "region": "EUR",
       "checked": "2026-12-20"
+    }
+  },
+  {
+    "id": "pressure-wash-simulator",
+    "name": "Pressure Wash Simulator",
+    "img": "pressure-wash.jpg",
+    "store": "Roblox",
+    "url": "https://www.roblox.com/es/games/7009799230/Pressure-Wash-Simulator",
+    "video": "H016B6Qz21Q",
+    "videoLabel": "Gameplay de limpieza",
+    "price": 0,
+    "priceChecked": "2026-12-21",
+    "devices": [
+      "PC",
+      "Móvil"
+    ],
+    "systems": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "modes": [
+      "En solitario",
+      "Servidor compartido"
+    ],
+    "genres": [
+      "Incremental",
+      "Simulación"
+    ],
+    "party": {
+      "shared": [
+        2,
+        20
+      ]
+    },
+    "capacity": "Puedes limpiar solo; servidor compartido de hasta 20",
+    "cross": "Robux opcionales. Puedes coincidir con amigos; no se verificó un objetivo cooperativo compartido.",
+    "label": "De lavar furgonetas a limpiar barrios",
+    "desc": "Limpia vehículos, casas y jardines con agua a presión. Cambia la boquilla y mejora el depósito para mantener el ritmo a medida que crecen los encargos.",
+    "pick": "La limpieza se nota en el escenario, no solo en un contador."
+  },
+  {
+    "id": "unrailed",
+    "name": "Unrailed!",
+    "img": "unrailed.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1016920/Unrailed/?cc=ES",
+    "video": "QXmTZkgpFio",
+    "videoLabel": "Tráiler de lanzamiento",
+    "price": 2.99,
+    "regular": 19.99,
+    "offer": "2027-01-04T19:00:00+01:00",
+    "priceChecked": "2026-12-21",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "modes": [
+      "Cooperativo",
+      "Competitivo",
+      "En solitario"
+    ],
+    "genres": [
+      "Acción",
+      "Construcción"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        4
+      ]
+    },
+    "capacity": "Cooperativo local u online para 2–4 · también en solitario",
+    "label": "Las vías se acaban. El tren no frena.",
+    "desc": "Cortad madera, picad piedra y colocad raíles mientras el tren sigue avanzando. Los mapas se generan distintos cada partida.",
+    "pick": "El que jura que va a traer madera suele ser el que deja al tren sin vía.",
+    "historical": {
+      "low": 2.99,
+      "url": "https://steamdb.info/app/1016920/",
+      "store": "Steam",
+      "region": "EUR",
+      "checked": "2026-12-21"
+    },
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/5760-comprar-unrailed-pc-mac-steam/",
+        "price": 1.49,
+        "checked": "2026-12-21",
+        "verifiedTotal": false,
+        "note": "Clave Steam. Precio anunciado; total para España sin verificar."
+      }
+    ]
+  },
+  {
+    "id": "soma",
+    "name": "SOMA",
+    "img": "soma.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/282140/SOMA/?cc=ES&l=spanish",
+    "video": "syhcF0Mx0j0",
+    "videoLabel": "Tráiler de gameplay",
+    "price": 5.79,
+    "regular": 28.99,
+    "offer": "2027-01-04T19:00:00+01:00",
+    "priceChecked": "2026-12-21",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "Historia",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "capacity": "1 jugador",
+    "label": "Una historia bajo el Atlántico",
+    "desc": "Exploras una instalación submarina y reconstruyes qué pasó. El terror es el medio; la historia va de identidad y de qué significa seguir siendo tú.",
+    "pick": "Si te apetece una historia de ciencia ficción que siga dando vueltas después de los créditos. El modo seguro conserva la historia con menos presión de los monstruos.",
+    "historical": {
+      "low": 1.44,
+      "url": "https://steamdb.info/app/282140/",
+      "store": "Steam",
+      "region": "EUR",
+      "checked": "2026-12-21"
     }
   }
 ]
