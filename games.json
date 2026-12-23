@@ -38,7 +38,7 @@
     "label": "Un piloto. Un titán.",
     "desc": "Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.",
     "pick": "Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo.",
-    "priceChecked": "2026-12-21",
+    "priceChecked": "2026-12-23",
     "historical": {
       "low": 2.99,
       "url": "https://steamdb.info/app/1237970/",
@@ -142,7 +142,7 @@
         "https://apps.apple.com/es/app/goose-goose-duck/id1558248707"
       ]
     ],
-    "priceChecked": "2026-12-19"
+    "priceChecked": "2026-12-23"
   },
   {
     "id": "crab-game",
@@ -180,7 +180,7 @@
     "label": "Solo queda uno",
     "desc": "Minijuegos de eliminación para picarte con tus amigos. Algunas pruebas se juegan mejor con una sala grande.",
     "pick": "Cuando sois muchos y queréis caos competitivo sin comprar nada.",
-    "priceChecked": "2026-12-19"
+    "priceChecked": "2026-12-23"
   },
   {
     "id": "what-remains-of-edith-finch",
@@ -211,25 +211,25 @@
     "label": "Una casa llena de historias",
     "desc": "Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.",
     "pick": "Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas.",
-    "priceChecked": "2026-12-21",
+    "priceChecked": "2026-12-23",
     "offer": "2027-01-04T19:00:00+01:00",
-    "alternatives": [
-      {
-        "store": "Instant Gaming",
-        "url": "https://www.instant-gaming.com/es/10106-comprar-what-remains-of-edith-finch-pc-steam/",
-        "price": 3.49,
-        "verifiedTotal": false,
-        "checked": "2026-12-21",
-        "note": "Clave Steam para Europa; precio anunciado, total en España no confirmado."
-      }
-    ],
     "historical": {
       "low": 4.62,
       "url": "https://steamdb.info/app/501300/",
       "store": "Steam",
       "region": "EUR",
       "checked": "2026-12-19"
-    }
+    },
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/10106-comprar-what-remains-of-edith-finch-pc-steam/",
+        "price": 3.49,
+        "verifiedTotal": false,
+        "checked": "2026-12-23",
+        "note": "Clave Steam para Europa; precio anunciado, total en España no confirmado."
+      }
+    ]
   },
   {
     "id": "leaf-blower-revolution",
@@ -260,7 +260,7 @@
     "label": "Una hoja más",
     "desc": "Empiezas quitando hojas a mano y acabas con un soplador que limpia zonas enteras en segundos. Mejora tu equipo y desbloquea nuevas zonas.",
     "pick": "Si te apetece un incremental donde se nota lo que mejora tu herramienta.",
-    "priceChecked": "2026-12-19"
+    "priceChecked": "2026-12-23"
   },
   {
     "id": "machine-party",
@@ -273,7 +273,7 @@
     "price": 5.61,
     "regular": 7.49,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-21",
+    "priceChecked": "2026-12-23",
     "devices": [
       "PC",
       "Consola"
@@ -383,7 +383,7 @@
     "video": "vZV1pQP09p8",
     "videoLabel": "Tráiler de gameplay · gamescom",
     "price": 0,
-    "priceChecked": "2026-12-19",
+    "priceChecked": "2026-12-23",
     "devices": [
       "PC"
     ],
@@ -476,7 +476,7 @@
     "video": "l1vxoBfrlXk",
     "videoLabel": "Tráiler",
     "price": 4.99,
-    "priceChecked": "2026-12-21",
+    "priceChecked": "2026-12-23",
     "devices": [
       "PC"
     ],
@@ -515,7 +515,7 @@
     "videoLabel": "Tráiler oficial",
     "price": 3.74,
     "regular": 24.99,
-    "priceChecked": "2026-12-21",
+    "priceChecked": "2026-12-23",
     "offer": "2027-01-04T19:00:00+01:00",
     "devices": [
       "PC"
@@ -595,7 +595,7 @@
     "price": 2.99,
     "regular": 19.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-21",
+    "priceChecked": "2026-12-23",
     "devices": [
       "PC"
     ],
@@ -635,7 +635,7 @@
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/5760-comprar-unrailed-pc-mac-steam/",
         "price": 1.49,
-        "checked": "2026-12-21",
+        "checked": "2026-12-23",
         "verifiedTotal": false,
         "note": "Clave Steam. Precio anunciado; total para España sin verificar."
       }
@@ -652,7 +652,7 @@
     "price": 5.79,
     "regular": 28.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-21",
+    "priceChecked": "2026-12-23",
     "devices": [
       "PC"
     ],
@@ -680,5 +680,264 @@
       "region": "EUR",
       "checked": "2026-12-21"
     }
+  },
+  {
+    "id": "renovate-a-house",
+    "name": "Renovate A House",
+    "img": "renovate-house.jpg",
+    "store": "Roblox",
+    "url": "https://www.roblox.com/games/74865107636750/Renovate-A-House",
+    "video": "lDXrco22syI",
+    "videoLabel": "Gameplay de reforma",
+    "price": 0,
+    "priceChecked": "2026-12-22",
+    "devices": [
+      "PC",
+      "Móvil"
+    ],
+    "systems": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "modes": [
+      "En solitario",
+      "Cooperativo",
+      "Servidor compartido"
+    ],
+    "genres": [
+      "Incremental",
+      "Simulación",
+      "Construcción"
+    ],
+    "party": {
+      "shared": [
+        2,
+        12
+      ]
+    },
+    "capacity": "Solo o con amigos; hasta 12 por servidor, límite del equipo cooperativo no confirmado",
+    "cross": "Robux opcionales. La ficha oficial permite trabajar en equipo.",
+    "label": "De casa destrozada a casa de ensueño",
+    "desc": "Limpia el jardín, quita la suciedad con agua a presión y pinta las paredes. Gana dinero para mejorar las herramientas y terminar la reforma más rápido.",
+    "pick": "Aquí el progreso se ve antes y después; también puedes repartir las tareas con colegas."
+  },
+  {
+    "id": "pico-park",
+    "name": "PICO PARK",
+    "img": "pico-park.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1509960/PICO_PARK/?cc=ES",
+    "video": "i-IZA8bIYFA",
+    "videoLabel": "Tráiler",
+    "price": 2.79,
+    "regular": 3.99,
+    "offer": "2027-01-04T19:00:00+01:00",
+    "priceChecked": "2026-12-23",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "modes": [
+      "Cooperativo"
+    ],
+    "genres": [
+      "Puzles",
+      "Plataformas"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        8
+      ]
+    },
+    "capacity": "Cooperativo local u online para 2–8",
+    "label": "Un salto mal dado y todos vuelven a empezar",
+    "desc": "Conseguís las llaves para abrir puertas resolviendo niveles cooperativos: os usáis de plataforma, os coordináis y superáis obstáculos juntos.",
+    "pick": "Ideal para vuestro grupo de ocho. El juego es barato y las discusiones forman parte de la diversión.",
+    "historical": {
+      "low": 2.79,
+      "url": "https://steamdb.info/app/1509960/",
+      "store": "Steam",
+      "region": "EUR",
+      "checked": "2026-12-22"
+    }
+  },
+  {
+    "id": "outer-wilds",
+    "name": "Outer Wilds",
+    "img": "outer-wilds.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/753640/Outer_Wilds/?cc=ES",
+    "video": "ZKJUMMCJvGM",
+    "videoLabel": "Tráiler de lanzamiento",
+    "price": 11.49,
+    "regular": 22.99,
+    "offer": "2027-01-04T19:00:00+01:00",
+    "priceChecked": "2026-12-23",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "Historia",
+      "Exploración",
+      "Ciencia ficción"
+    ],
+    "capacity": "1 jugador",
+    "label": "Un sistema solar. Un misterio.",
+    "desc": "Viaja entre planetas y descubre pistas de una civilización antigua mientras intentas entender un extraño bucle temporal. El conocimiento es la llave para avanzar.",
+    "pick": "La historia se arma explorando, no siguiendo una lista de misiones. Cuanto menos sepas antes de entrar, mejor.",
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/2586-comprar-outer-wilds-pc-juego-steam/",
+        "price": 8.29,
+        "checked": "2026-12-23",
+        "verifiedTotal": false,
+        "note": "Clave Steam. Precio anunciado, total con IVA para España sin comprobar."
+      }
+    ]
+  },
+  {
+    "id": "a-game-about-digging-a-hole",
+    "name": "A Game About Digging A Hole",
+    "video": "TSM4uMtGdUo",
+    "videoLabel": "Tráiler de lanzamiento",
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "Incremental",
+      "Exploración",
+      "Simulación"
+    ],
+    "capacity": "1 jugador",
+    "label": "Una pala, un jardín y mucho por descubrir",
+    "desc": "Excava un agujero, vende los minerales y mejora tu pala, batería y equipamiento para profundizar. El terreno cambia físicamente a medida que avanzas.",
+    "pick": "Un incremental corto de verdad: cada mejora se traduce en una excavación más grande, no solo en un número.",
+    "historical": {
+      "low": 2.24,
+      "url": "https://steamdb.info/app/3244220/",
+      "store": "Steam",
+      "region": "EUR",
+      "checked": "2026-12-23"
+    },
+    "img": "a-game-about-digging-a-hole.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/3244220/?cc=ES",
+    "priceChecked": "2026-12-23",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "price": 2.24,
+    "regular": 4.99,
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/18672-comprar-a-game-about-digging-a-hole-pc-steam/",
+        "price": 1.79,
+        "checked": "2026-12-23",
+        "verifiedTotal": false,
+        "note": "Clave Steam anunciada. Total con IVA y posibles comisiones sin verificar."
+      }
+    ],
+    "hero": "a-game-about-digging-a-hole-hero.jpg"
+  },
+  {
+    "id": "muck",
+    "name": "Muck",
+    "video": "kxCOad3yHRI",
+    "videoLabel": "Tráiler de gameplay",
+    "modes": [
+      "En solitario",
+      "Cooperativo",
+      "Competitivo"
+    ],
+    "genres": [
+      "Supervivencia",
+      "Construcción",
+      "Acción"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        8
+      ]
+    },
+    "capacity": "Solo o cooperativo; 8 jugadores recomendados (sin máximo oficial confirmado)",
+    "cross": "Juego base gratuito.",
+    "label": "Sobrevive a la isla con tus colegas",
+    "desc": "Recolecta recursos, fabrica herramientas y construye refugios para sobrevivir a noches cada vez más peligrosas en una isla generada proceduralmente.",
+    "pick": "Una mezcla de Minecraft y roguelike que da pie a partidas caóticas con amigos.",
+    "sources": [
+      [
+        "Capacidad recomendada",
+        "https://www.co-optimus.com/game/9815/pc/muck.html"
+      ]
+    ],
+    "img": "muck.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1625450/?cc=ES",
+    "priceChecked": "2026-12-23",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "price": 0,
+    "hero": "muck-hero.jpg"
+  },
+  {
+    "id": "it-takes-two",
+    "name": "It Takes Two",
+    "video": "nh85BaIF0rk",
+    "videoLabel": "Tráiler oficial de lanzamiento",
+    "modes": [
+      "Cooperativo"
+    ],
+    "genres": [
+      "Aventura",
+      "Puzles",
+      "Historia"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        2
+      ]
+    },
+    "capacity": "2 jugadores, local u online",
+    "cross": "Una sola copia del juego basta si el segundo usa el Pase de amigo; requiere cuenta EA.",
+    "label": "Dos personas, decenas de mecánicas",
+    "desc": "Dos personajes se convierten en muñecos y atraviesan mundos fantásticos con habilidades complementarias y puzles que requieren colaboración.",
+    "pick": "Ideal para jugar con Andrew: cada nivel sorprende con mecánicas diferentes.",
+    "offer": "2027-01-04T19:00:00+01:00",
+    "img": "it-takes-two.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1426210/?cc=ES",
+    "priceChecked": "2026-12-23",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "price": 7.99,
+    "regular": 39.99
   }
 ]
