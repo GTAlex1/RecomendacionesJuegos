@@ -38,7 +38,7 @@
     "label": "Un piloto. Un titán.",
     "desc": "Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.",
     "pick": "Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo.",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "historical": {
       "low": 2.99,
       "url": "https://steamdb.info/app/1237970/",
@@ -142,7 +142,7 @@
         "https://apps.apple.com/es/app/goose-goose-duck/id1558248707"
       ]
     ],
-    "priceChecked": "2026-12-23"
+    "priceChecked": "2026-12-24"
   },
   {
     "id": "crab-game",
@@ -180,7 +180,7 @@
     "label": "Solo queda uno",
     "desc": "Minijuegos de eliminación para picarte con tus amigos. Algunas pruebas se juegan mejor con una sala grande.",
     "pick": "Cuando sois muchos y queréis caos competitivo sin comprar nada.",
-    "priceChecked": "2026-12-23"
+    "priceChecked": "2026-12-24"
   },
   {
     "id": "what-remains-of-edith-finch",
@@ -211,7 +211,7 @@
     "label": "Una casa llena de historias",
     "desc": "Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.",
     "pick": "Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas.",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "offer": "2027-01-04T19:00:00+01:00",
     "historical": {
       "low": 4.62,
@@ -226,7 +226,7 @@
         "url": "https://www.instant-gaming.com/es/10106-comprar-what-remains-of-edith-finch-pc-steam/",
         "price": 3.49,
         "verifiedTotal": false,
-        "checked": "2026-12-23",
+        "checked": "2026-12-24",
         "note": "Clave Steam para Europa; precio anunciado, total en España no confirmado."
       }
     ]
@@ -260,7 +260,7 @@
     "label": "Una hoja más",
     "desc": "Empiezas quitando hojas a mano y acabas con un soplador que limpia zonas enteras en segundos. Mejora tu equipo y desbloquea nuevas zonas.",
     "pick": "Si te apetece un incremental donde se nota lo que mejora tu herramienta.",
-    "priceChecked": "2026-12-23"
+    "priceChecked": "2026-12-24"
   },
   {
     "id": "machine-party",
@@ -273,7 +273,7 @@
     "price": 5.61,
     "regular": 7.49,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC",
       "Consola"
@@ -383,7 +383,7 @@
     "video": "vZV1pQP09p8",
     "videoLabel": "Tráiler de gameplay · gamescom",
     "price": 0,
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -476,7 +476,7 @@
     "video": "l1vxoBfrlXk",
     "videoLabel": "Tráiler",
     "price": 4.99,
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -515,7 +515,7 @@
     "videoLabel": "Tráiler oficial",
     "price": 3.74,
     "regular": 24.99,
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "offer": "2027-01-04T19:00:00+01:00",
     "devices": [
       "PC"
@@ -542,7 +542,17 @@
       "store": "Steam",
       "region": "EUR",
       "checked": "2026-12-20"
-    }
+    },
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/6002-comprar-the-forgotten-city-pc-juego-steam/",
+        "price": 2.89,
+        "checked": "2026-12-24",
+        "verifiedTotal": false,
+        "note": "Clave Steam anunciada. Total con IVA y posibles comisiones sin verificar."
+      }
+    ]
   },
   {
     "id": "pressure-wash-simulator",
@@ -595,7 +605,7 @@
     "price": 2.99,
     "regular": 19.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -635,7 +645,7 @@
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/5760-comprar-unrailed-pc-mac-steam/",
         "price": 1.49,
-        "checked": "2026-12-23",
+        "checked": "2026-12-24",
         "verifiedTotal": false,
         "note": "Clave Steam. Precio anunciado; total para España sin verificar."
       }
@@ -652,7 +662,7 @@
     "price": 5.79,
     "regular": 28.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -734,7 +744,7 @@
     "price": 2.79,
     "regular": 3.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -777,7 +787,7 @@
     "price": 11.49,
     "regular": 22.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -801,7 +811,7 @@
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/2586-comprar-outer-wilds-pc-juego-steam/",
         "price": 8.29,
-        "checked": "2026-12-23",
+        "checked": "2026-12-24",
         "verifiedTotal": false,
         "note": "Clave Steam. Precio anunciado, total con IVA para España sin comprobar."
       }
@@ -834,7 +844,7 @@
     "img": "a-game-about-digging-a-hole.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/3244220/?cc=ES",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -848,7 +858,7 @@
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/18672-comprar-a-game-about-digging-a-hole-pc-steam/",
         "price": 1.79,
-        "checked": "2026-12-23",
+        "checked": "2026-12-24",
         "verifiedTotal": false,
         "note": "Clave Steam anunciada. Total con IVA y posibles comisiones sin verificar."
       }
@@ -890,7 +900,7 @@
     "img": "muck.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/1625450/?cc=ES",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -930,7 +940,7 @@
     "img": "it-takes-two.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/1426210/?cc=ES",
-    "priceChecked": "2026-12-23",
+    "priceChecked": "2026-12-24",
     "devices": [
       "PC"
     ],
@@ -939,5 +949,146 @@
     ],
     "price": 7.99,
     "regular": 39.99
+  },
+  {
+    "id": "powerwash-simulator",
+    "name": "PowerWash Simulator",
+    "video": "k5G-2qTupCk",
+    "videoLabel": "Tráiler oficial de lanzamiento",
+    "modes": [
+      "En solitario",
+      "Cooperativo"
+    ],
+    "genres": [
+      "Incremental",
+      "Simulación",
+      "Relajante"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        6
+      ]
+    },
+    "capacity": "Solo; carrera hasta 2 jugadores, juego libre hasta 6",
+    "cross": "El modo libre permite repetir trabajos que ya haya completado el anfitrión.",
+    "label": "Limpia el mundo a golpe de agua",
+    "desc": "Limpia patios, vehículos y estructuras con una hidrolimpiadora. Cobra por trabajos, mejora tus herramientas y desbloquea nuevos lugares.",
+    "pick": "La versión de Steam del tipo de limpieza y mejoras que te gusta en Roblox, con mapas que se transforman visiblemente.",
+    "sources": [
+      [
+        "FAQ oficial de los modos de juego",
+        "https://steamcommunity.com/app/1290000/discussions/0/4353365966426924959/"
+      ]
+    ],
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1290000/?cc=ES",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "price": 9.99,
+    "regular": 24.99,
+    "priceChecked": "2026-12-24",
+    "img": "powerwash-simulator.jpg",
+    "hero": "powerwash-simulator-hero.jpg"
+  },
+  {
+    "id": "unturned",
+    "name": "Unturned",
+    "video": "CXs71qEvLNU",
+    "videoLabel": "Tráiler de lanzamiento para PC",
+    "modes": [
+      "En solitario",
+      "Cooperativo",
+      "Competitivo"
+    ],
+    "genres": [
+      "Supervivencia",
+      "Exploración",
+      "Acción",
+      "Construcción"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        24
+      ],
+      "versus": [
+        2,
+        24
+      ]
+    },
+    "capacity": "Solo o servidores PvE/PvP; capacidad configurable por servidor (ejemplo oficial de 24)",
+    "cross": "Juego base gratuito en Steam; cosméticos y extras opcionales. Las ediciones de consola son distintas.",
+    "label": "Un apocalipsis zombi de mundo abierto",
+    "desc": "Explora pueblos y mapas, busca comida y suministros, mejora tu base, conduce vehículos y sobrevive a los zombis con amigos.",
+    "pick": "Si te mola explorar en SPZ, aquí tienes otro survival posapocalíptico que puedes jugar incluso fuera del horario del servidor.",
+    "sources": [
+      [
+        "Documentación oficial de servidores",
+        "https://docs.smartlydressedgames.com/en/latest/servers/server-hosting.html"
+      ]
+    ],
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/304930/?cc=ES",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "price": 0,
+    "priceChecked": "2026-12-24",
+    "img": "unturned.jpg",
+    "hero": "unturned-hero.jpg"
+  },
+  {
+    "id": "a-way-out",
+    "name": "A Way Out",
+    "video": "_ApSmPvxz1o",
+    "videoLabel": "Tráiler oficial de gameplay",
+    "modes": [
+      "Cooperativo"
+    ],
+    "genres": [
+      "Aventura",
+      "Historia",
+      "Acción",
+      "Puzles"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        2
+      ]
+    },
+    "capacity": "Exactamente 2 jugadores, en pantalla dividida local u online",
+    "cross": "En Steam puedes jugar con una única copia mediante Remote Play Together. Requiere cuenta EA.",
+    "label": "Dos presos, una fuga y una historia compartida",
+    "desc": "Coopera con un amigo para escapar de prisión y seguir una aventura cinematográfica llena de puzles, acción y decisiones conjuntas.",
+    "pick": "De los creadores de It Takes Two, una historia muy distinta y hecha para dos personas.",
+    "sources": [
+      [
+        "FAQ oficial de Hazelight",
+        "https://hazelight.se/faq"
+      ]
+    ],
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1222700/?cc=ES",
+    "devices": [
+      "PC"
+    ],
+    "systems": [
+      "Windows"
+    ],
+    "price": 2.99,
+    "regular": 29.99,
+    "priceChecked": "2026-12-24",
+    "img": "a-way-out.jpg"
   }
 ]
