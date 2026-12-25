@@ -38,7 +38,7 @@
     "label": "Un piloto. Un titán.",
     "desc": "Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.",
     "pick": "Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo.",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "historical": {
       "low": 2.99,
       "url": "https://steamdb.info/app/1237970/",
@@ -142,7 +142,7 @@
         "https://apps.apple.com/es/app/goose-goose-duck/id1558248707"
       ]
     ],
-    "priceChecked": "2026-12-24"
+    "priceChecked": "2026-12-25"
   },
   {
     "id": "crab-game",
@@ -180,7 +180,7 @@
     "label": "Solo queda uno",
     "desc": "Minijuegos de eliminación para picarte con tus amigos. Algunas pruebas se juegan mejor con una sala grande.",
     "pick": "Cuando sois muchos y queréis caos competitivo sin comprar nada.",
-    "priceChecked": "2026-12-24"
+    "priceChecked": "2026-12-25"
   },
   {
     "id": "what-remains-of-edith-finch",
@@ -211,7 +211,7 @@
     "label": "Una casa llena de historias",
     "desc": "Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.",
     "pick": "Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas.",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "offer": "2027-01-04T19:00:00+01:00",
     "historical": {
       "low": 4.62,
@@ -226,7 +226,7 @@
         "url": "https://www.instant-gaming.com/es/10106-comprar-what-remains-of-edith-finch-pc-steam/",
         "price": 3.49,
         "verifiedTotal": false,
-        "checked": "2026-12-24",
+        "checked": "2026-12-25",
         "note": "Clave Steam para Europa; precio anunciado, total en España no confirmado."
       }
     ]
@@ -260,7 +260,7 @@
     "label": "Una hoja más",
     "desc": "Empiezas quitando hojas a mano y acabas con un soplador que limpia zonas enteras en segundos. Mejora tu equipo y desbloquea nuevas zonas.",
     "pick": "Si te apetece un incremental donde se nota lo que mejora tu herramienta.",
-    "priceChecked": "2026-12-24"
+    "priceChecked": "2026-12-25"
   },
   {
     "id": "machine-party",
@@ -273,7 +273,7 @@
     "price": 5.61,
     "regular": 7.49,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC",
       "Consola"
@@ -383,7 +383,7 @@
     "video": "vZV1pQP09p8",
     "videoLabel": "Tráiler de gameplay · gamescom",
     "price": 0,
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -476,7 +476,7 @@
     "video": "l1vxoBfrlXk",
     "videoLabel": "Tráiler",
     "price": 4.99,
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -515,7 +515,7 @@
     "videoLabel": "Tráiler oficial",
     "price": 3.74,
     "regular": 24.99,
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "offer": "2027-01-04T19:00:00+01:00",
     "devices": [
       "PC"
@@ -548,7 +548,7 @@
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/6002-comprar-the-forgotten-city-pc-juego-steam/",
         "price": 2.89,
-        "checked": "2026-12-24",
+        "checked": "2026-12-25",
         "verifiedTotal": false,
         "note": "Clave Steam anunciada. Total con IVA y posibles comisiones sin verificar."
       }
@@ -605,7 +605,7 @@
     "price": 2.99,
     "regular": 19.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -644,8 +644,8 @@
       {
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/5760-comprar-unrailed-pc-mac-steam/",
-        "price": 1.49,
-        "checked": "2026-12-24",
+        "price": 1.89,
+        "checked": "2026-12-25",
         "verifiedTotal": false,
         "note": "Clave Steam. Precio anunciado; total para España sin verificar."
       }
@@ -662,7 +662,7 @@
     "price": 5.79,
     "regular": 28.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -744,7 +744,7 @@
     "price": 2.79,
     "regular": 3.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -787,7 +787,7 @@
     "price": 11.49,
     "regular": 22.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -811,7 +811,7 @@
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/2586-comprar-outer-wilds-pc-juego-steam/",
         "price": 8.29,
-        "checked": "2026-12-24",
+        "checked": "2026-12-25",
         "verifiedTotal": false,
         "note": "Clave Steam. Precio anunciado, total con IVA para España sin comprobar."
       }
@@ -844,7 +844,7 @@
     "img": "a-game-about-digging-a-hole.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/3244220/?cc=ES",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -858,7 +858,7 @@
         "store": "Instant Gaming",
         "url": "https://www.instant-gaming.com/es/18672-comprar-a-game-about-digging-a-hole-pc-steam/",
         "price": 1.79,
-        "checked": "2026-12-24",
+        "checked": "2026-12-25",
         "verifiedTotal": false,
         "note": "Clave Steam anunciada. Total con IVA y posibles comisiones sin verificar."
       }
@@ -900,7 +900,7 @@
     "img": "muck.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/1625450/?cc=ES",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -940,7 +940,7 @@
     "img": "it-takes-two.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/1426210/?cc=ES",
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "devices": [
       "PC"
     ],
@@ -991,7 +991,7 @@
     ],
     "price": 9.99,
     "regular": 24.99,
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "img": "powerwash-simulator.jpg",
     "hero": "powerwash-simulator-hero.jpg"
   },
@@ -1043,7 +1043,7 @@
       "Linux"
     ],
     "price": 0,
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "img": "unturned.jpg",
     "hero": "unturned-hero.jpg"
   },
@@ -1088,7 +1088,130 @@
     ],
     "price": 2.99,
     "regular": 29.99,
-    "priceChecked": "2026-12-24",
+    "priceChecked": "2026-12-25",
     "img": "a-way-out.jpg"
+  },
+  {
+    "id": "murky-divers",
+    "name": "Murky Divers",
+    "img": "murky-divers.jpg",
+    "hero": "murky-divers-hero.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/2963880/?cc=ES&l=spanish",
+    "video": "nuE-R7O0Zpk",
+    "videoLabel": "Tráiler oficial 1.0",
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "modes": [
+      "En solitario",
+      "Cooperativo"
+    ],
+    "genres": [
+      "Terror",
+      "Exploración",
+      "Acción"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        8
+      ]
+    },
+    "capacity": "Solo o con 2–8 jugadores en línea",
+    "label": "Un submarino, un montón de malas decisiones",
+    "desc": "Explorad laboratorios submarinos abandonados, recuperad pruebas y volved al submarino antes de que se agote el oxígeno. Las criaturas y el caos del equipo complican cada expedición.",
+    "pick": "Para jugar con el grupo de R.E.P.O.: la coordinación del submarino da pie a sustos y risas.",
+    "price": 4.94,
+    "regular": 8.99,
+    "priceChecked": "2026-12-25",
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/17137-comprar-murky-divers-pc-juego-steam/?currency=EUR",
+        "price": 0.99,
+        "checked": "2026-12-25",
+        "verifiedTotal": false,
+        "note": "Clave Steam global anunciada; total con IVA y posibles comisiones sin verificar."
+      }
+    ]
+  },
+  {
+    "id": "digseum",
+    "name": "Digseum",
+    "img": "digseum.jpg",
+    "hero": "digseum-hero.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/3361470/?cc=ES&l=spanish",
+    "video": "gDzylp9a3qs",
+    "videoLabel": "Resumen del juego",
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "modes": [
+      "En solitario"
+    ],
+    "genres": [
+      "Incremental",
+      "Simulación"
+    ],
+    "party": {},
+    "capacity": "1 jugador",
+    "label": "De las excavaciones a tu propio museo",
+    "desc": "Excava reliquias, expón las piezas en tu museo y usa los ingresos de los visitantes para mejorar tus herramientas y ampliar la colección.",
+    "pick": "Un incremental corto en el que cada hallazgo transforma tu museo y financia la siguiente expedición.",
+    "price": 1.94,
+    "regular": 2.99,
+    "priceChecked": "2026-12-25",
+    "extras": [
+      [
+        "Tráiler oficial en Steam",
+        "https://store.steampowered.com/app/3361470/?cc=ES&l=spanish"
+      ]
+    ]
+  },
+  {
+    "id": "alien-swarm-reactive-drop",
+    "name": "Alien Swarm: Reactive Drop",
+    "img": "alien-swarm-reactive-drop.jpg",
+    "hero": "alien-swarm-reactive-drop-hero.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/563560/?cc=ES&l=spanish",
+    "video": "_VJFbHVc3wo",
+    "videoLabel": "Gameplay",
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "modes": [
+      "En solitario",
+      "Cooperativo",
+      "Competitivo"
+    ],
+    "genres": [
+      "Acción",
+      "Táctico"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        8
+      ]
+    },
+    "capacity": "Solo con bots o cooperativo de 2–8 jugadores",
+    "label": "Ocho marines contra las hordas",
+    "desc": "Completa misiones tácticas con una escuadra, desbloquea equipamiento y enfrenta enjambres alienígenas en campañas y desafíos de la comunidad.",
+    "pick": "Gratis para todo el grupo: incluye campañas cooperativas y mapas del Workshop.",
+    "price": 0,
+    "priceChecked": "2026-12-25",
+    "cross": "Juego base gratuito; artículos de compra opcionales."
   }
 ]
