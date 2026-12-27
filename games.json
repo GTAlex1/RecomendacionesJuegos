@@ -38,7 +38,7 @@
     "label": "Un piloto. Un titán.",
     "desc": "Corre por las paredes, salta entre plataformas y pilota un meca. La campaña tiene una gran pareja protagonista: un piloto y su titán, BT.",
     "pick": "Para una campaña corta de ciencia ficción o para jugar Defensa de la frontera en equipo.",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "historical": {
       "low": 2.99,
       "url": "https://steamdb.info/app/1237970/",
@@ -142,7 +142,7 @@
         "https://apps.apple.com/es/app/goose-goose-duck/id1558248707"
       ]
     ],
-    "priceChecked": "2026-12-26"
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "crab-game",
@@ -180,7 +180,7 @@
     "label": "Solo queda uno",
     "desc": "Minijuegos de eliminación para picarte con tus amigos. Algunas pruebas se juegan mejor con una sala grande.",
     "pick": "Cuando sois muchos y queréis caos competitivo sin comprar nada.",
-    "priceChecked": "2026-12-26"
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "what-remains-of-edith-finch",
@@ -211,7 +211,7 @@
     "label": "Una casa llena de historias",
     "desc": "Exploras una casa familiar llena de habitaciones cerradas. Cada historia cambia cómo juegas y te revela algo más de la familia.",
     "pick": "Si quieres historia y atmósfera sin combate ni una aventura de cuarenta horas.",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "offer": "2027-01-04T19:00:00+01:00",
     "historical": {
       "low": 4.62,
@@ -260,7 +260,7 @@
     "label": "Una hoja más",
     "desc": "Empiezas quitando hojas a mano y acabas con un soplador que limpia zonas enteras en segundos. Mejora tu equipo y desbloquea nuevas zonas.",
     "pick": "Si te apetece un incremental donde se nota lo que mejora tu herramienta.",
-    "priceChecked": "2026-12-26"
+    "priceChecked": "2026-12-27"
   },
   {
     "id": "machine-party",
@@ -273,7 +273,7 @@
     "price": 5.61,
     "regular": 7.49,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC",
       "Consola"
@@ -383,7 +383,7 @@
     "video": "vZV1pQP09p8",
     "videoLabel": "Tráiler de gameplay · gamescom",
     "price": 0,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -476,7 +476,7 @@
     "video": "l1vxoBfrlXk",
     "videoLabel": "Tráiler",
     "price": 4.99,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -515,7 +515,7 @@
     "videoLabel": "Tráiler oficial",
     "price": 3.74,
     "regular": 24.99,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "offer": "2027-01-04T19:00:00+01:00",
     "devices": [
       "PC"
@@ -605,7 +605,7 @@
     "price": 2.99,
     "regular": 19.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -662,7 +662,7 @@
     "price": 5.79,
     "regular": 28.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -744,7 +744,7 @@
     "price": 2.79,
     "regular": 3.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -787,7 +787,7 @@
     "price": 11.49,
     "regular": 22.99,
     "offer": "2027-01-04T19:00:00+01:00",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -844,7 +844,7 @@
     "img": "a-game-about-digging-a-hole.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/3244220/?cc=ES",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -900,7 +900,7 @@
     "img": "muck.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/1625450/?cc=ES",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -940,7 +940,7 @@
     "img": "it-takes-two.jpg",
     "store": "Steam",
     "url": "https://store.steampowered.com/app/1426210/?cc=ES",
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "devices": [
       "PC"
     ],
@@ -991,7 +991,7 @@
     ],
     "price": 9.99,
     "regular": 24.99,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "img": "powerwash-simulator.jpg",
     "hero": "powerwash-simulator-hero.jpg"
   },
@@ -1043,7 +1043,7 @@
       "Linux"
     ],
     "price": 0,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "img": "unturned.jpg",
     "hero": "unturned-hero.jpg"
   },
@@ -1088,7 +1088,7 @@
     ],
     "price": 2.99,
     "regular": 29.99,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "img": "a-way-out.jpg"
   },
   {
@@ -1127,7 +1127,7 @@
     "pick": "Para jugar con el grupo de R.E.P.O.: la coordinación del submarino da pie a sustos y risas.",
     "price": 4.94,
     "regular": 8.99,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "alternatives": [
       {
         "store": "Instant Gaming",
@@ -1168,7 +1168,7 @@
     "pick": "Un incremental corto en el que cada hallazgo transforma tu museo y financia la siguiente expedición.",
     "price": 1.94,
     "regular": 2.99,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "extras": [
       [
         "Tráiler oficial en Steam",
@@ -1211,7 +1211,7 @@
     "desc": "Completa misiones tácticas con una escuadra, desbloquea equipamiento y enfrenta enjambres alienígenas en campañas y desafíos de la comunidad.",
     "pick": "Gratis para todo el grupo: incluye campañas cooperativas y mapas del Workshop.",
     "price": 0,
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "cross": "Juego base gratuito; artículos de compra opcionales."
   },
   {
@@ -1248,7 +1248,7 @@
     "devices": [
       "PC"
     ],
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "regular": 4.99
   },
   {
@@ -1279,7 +1279,7 @@
     "devices": [
       "PC"
     ],
-    "priceChecked": "2026-12-26",
+    "priceChecked": "2026-12-27",
     "regular": 5.69
   },
   {
@@ -1318,6 +1318,131 @@
     "devices": [
       "PC"
     ],
-    "priceChecked": "2026-12-26"
+    "priceChecked": "2026-12-27"
+  },
+  {
+    "id": "human-fall-flat",
+    "name": "Human Fall Flat",
+    "video": "3LeROFsXzzM",
+    "videoLabel": "Tráiler oficial de gameplay",
+    "modes": [
+      "En solitario",
+      "Cooperativo"
+    ],
+    "genres": [
+      "Plataformas",
+      "Puzles",
+      "Party"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        8
+      ]
+    },
+    "capacity": "1 jugador · cooperativo online hasta 8",
+    "label": "Plataformas y física para perder los nervios",
+    "desc": "Resuelve puzles abiertos con un personaje de movimientos torpes, utilizando objetos y el escenario. Hasta ocho amigos pueden liarla juntos.",
+    "pick": "Ideal para una tarde de risas con colegas y niveles de la comunidad.",
+    "img": "human-fall-flat.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/477160/?cc=ES&l=spanish",
+    "price": 5.99,
+    "systems": [
+      "Windows",
+      "macOS"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "priceChecked": "2026-12-27",
+    "regular": 19.99,
+    "offer": "2027-01-04T19:00:00+01:00",
+    "alternatives": [
+      {
+        "store": "Instant Gaming",
+        "url": "https://www.instant-gaming.com/es/1611-comprar-human-fall-flat-pc-mac-juego-steam/",
+        "price": 0.99,
+        "checked": "2026-12-27",
+        "verifiedTotal": false,
+        "note": "Clave Steam anunciada; comprobar activación en España y total con IVA/comisiones."
+      }
+    ]
+  },
+  {
+    "id": "mining-mechs",
+    "name": "Mining Mechs",
+    "video": "0XmRJjFtXWI",
+    "videoLabel": "Tráiler oficial de gameplay",
+    "modes": [
+      "En solitario",
+      "Cooperativo"
+    ],
+    "genres": [
+      "Incremental",
+      "Exploración",
+      "Simulación"
+    ],
+    "party": {
+      "co-op": [
+        2,
+        8
+      ]
+    },
+    "capacity": "1 jugador · cooperativo online hasta 8",
+    "label": "Excava, mejora tu robot y baja más",
+    "desc": "Explora el subsuelo, extrae minerales, véndelos y mejora la capacidad y profundidad de tu robot. Conecta minas para obtener ingresos pasivos.",
+    "pick": "Incremental de recurso y mejora visible, como los juegos de cavar y transformar el mapa.",
+    "img": "mining-mechs.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/1603180/?cc=ES&l=spanish",
+    "price": 0.59,
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "priceChecked": "2026-12-27",
+    "regular": 2.99,
+    "offer": "2027-01-04T19:00:00+01:00"
+  },
+  {
+    "id": "scp-secret-laboratory",
+    "name": "SCP: Secret Laboratory",
+    "video": "lxxr94zUxuU",
+    "videoLabel": "Tráiler oficial de gameplay",
+    "modes": [
+      "Competitivo",
+      "Servidor compartido"
+    ],
+    "genres": [
+      "Terror",
+      "Supervivencia",
+      "Acción"
+    ],
+    "party": {},
+    "capacity": "Multijugador por facciones · capacidad variable según servidor",
+    "label": "Una instalación en absoluto caos",
+    "desc": "Distintas facciones luchan por sobrevivir o contener anomalías en una instalación. Puedes coincidir con amigos, pero los roles no garantizan estar en el mismo equipo.",
+    "pick": "Terror multijugador gratuito con situaciones inesperadas y partidas distintas.",
+    "img": "scp-secret-laboratory.jpg",
+    "store": "Steam",
+    "url": "https://store.steampowered.com/app/700330/?cc=ES&l=spanish",
+    "price": 0,
+    "systems": [
+      "Windows"
+    ],
+    "devices": [
+      "PC"
+    ],
+    "priceChecked": "2026-12-27",
+    "sources": [
+      [
+        "Web oficial",
+        "https://www.scpslgame.com/"
+      ]
+    ],
+    "cross": "Juego base gratuito; los servidores son comunitarios y no garantizan que tus amigos reciban la misma facción."
   }
 ]

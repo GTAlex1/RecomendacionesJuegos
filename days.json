@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-27",
+    "games": [
+      "human-fall-flat",
+      "mining-mechs",
+      "scp-secret-laboratory"
+    ]
+  },
+  {
     "date": "2026-12-26",
     "games": [
       "chained-together",

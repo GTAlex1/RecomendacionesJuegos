@@ -1,4 +1,8 @@
 {
-  "date": "2026-12-26",
-  "games": ["chained-together", "gnorp-apologue", "no-more-room-in-hell"]
+  "date": "2026-12-27",
+  "games": [
+    "human-fall-flat",
+    "mining-mechs",
+    "scp-secret-laboratory"
+  ]
 }
