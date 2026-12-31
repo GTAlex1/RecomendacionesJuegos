@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-31",
+    "games": [
+      "fix-the-road",
+      "bopl-battle",
+      "lethal-company"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "games": [
       "powerwash-everything",
